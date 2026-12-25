@@ -1,0 +1,6 @@
+min_maki_version = "0.8.2"
+
+[permissions]
+net = true
+net_hosts = ["api.keenable.ai:443"]
+env = true
